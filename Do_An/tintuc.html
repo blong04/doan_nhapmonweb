@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tin tức - PHUBA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/tintuc.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="top-header">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="img/home/logo.png" alt="PHUBA Logo">
+                    </a>
+                </div>
+                <div class="auth-buttons">
+                    <a href="dangnhap.html" class="btn btn-outline">Đăng nhập</a>
+                    <a href="dangky.html" class="btn btn-primary">Đăng ký</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-menu">
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="lichtrinh.html">Lịch trình</a></li>
+                    <li><a href="tracuuve.html">Tra cứu vé</a></li>
+                    <li class="active"><a href="tintuc.html">Tin tức</a></li>
+                    <li><a href="gioithieu.html">Giới thiệu</a></li>
+                    <li><a href="lab.html">Lab thực hành</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <section class="news-content">
+        <div class="container">
+            <div class="news-categories">
+                <ul class="category-tabs">
+                    <li class="active"><a href="#all">Tất cả tin tức</a></li>
+                    <li><a href="#">Khuyến mãi</a></li>
+                    <li><a href="#">Dịch vụ</a></li>
+                    <li><a href="#">Du lịch</a></li>
+                    <li><a href="#">Công ty</a></li>
+                </ul>
+            </div>
+
+            <div class="featured-news">
+                <div class="featured-news-item">
+                    <div class="featured-news-image">
+                        <img src="img/news/tin_main.jpeg" alt="Tin tức nổi bật">
+                    </div>
+                    <div class="featured-news-content">
+                        <div class="news-category">Khuyến mãi</div>
+                        <h2>Chương trình khuyến mãi mùa hè 2025 - Giảm đến 30% giá vé</h2>
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar-alt"></i> 01/06/2025</span>
+                            <span class="news-views"><i class="far fa-eye"></i> 1,234 lượt xem</span>
+                        </div>
+                        <p class="news-excerpt">PHUBA triển khai chương trình khuyến mãi mùa hè 2025 với nhiều ưu đãi hấp dẫn. Giảm đến 30% giá vé cho tất cả các tuyến đường từ ngày 01/06 đến 31/08/2025. Đặc biệt, khách hàng thành viên sẽ được hưởng thêm nhiều đặc quyền...</p>
+                        <a href="chitiettintuc.html" class="btn btn-primary">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="news-grid" id="all">
+                <div class="news-item">
+                    <div class="news-image">
+                        <img src="img/news/tin1.jpeg" alt="Tin tức 1">
+                        <div class="news-category">Khuyến mãi</div>
+                    </div>
+                    <div class="news-content">
+                        <h3><a href="chitiettintuc.html">Ưu đãi đặc biệt cho sinh viên trong dịp hè 2025</a></h3>
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar-alt"></i> 15/05/2025</span>
+                            <span class="news-views"><i class="far fa-eye"></i> 856 lượt xem</span>
+                        </div>
+                        <p class="news-excerpt">PHUBA triển khai chương trình ưu đãi đặc biệt dành cho sinh viên trong dịp hè 2025. Giảm 20% giá vé khi xuất trình thẻ sinh viên...</p>
+                        <a href="chitiettintuc.html" class="read-more">Xem thêm <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-item">
+                    <div class="news-image">
+                        <img src="img/news/tin2.jpeg" alt="Tin tức 2">
+                        <div class="news-category">Dịch vụ</div>
+                    </div>
+                    <div class="news-content">
+                        <h3><a href="chitiettintuc.html">PHUBA nâng cấp đội xe với 20 xe giường nằm cao cấp mới</a></h3>
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar-alt"></i> 10/05/2025</span>
+                            <span class="news-views"><i class="far fa-eye"></i> 723 lượt xem</span>
+                        </div>
+                        <p class="news-excerpt">Nhằm nâng cao chất lượng dịch vụ, PHUBA vừa đầu tư thêm 20 xe giường nằm cao cấp mới với nhiều tiện nghi hiện đại...</p>
+                        <a href="chitiettintuc.html" class="read-more">Xem thêm <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-item">
+                    <div class="news-image">
+                        <img src="img/news/tin3.jpeg" alt="Tin tức 3">
+                        <div class="news-category">Du lịch</div>
+                    </div>
+                    <div class="news-content">
+                        <h3><a href="chitiettintuc.html">Top 5 điểm du lịch hấp dẫn nhất miền Trung mùa hè này</a></h3>
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar-alt"></i> 05/05/2025</span>
+                            <span class="news-views"><i class="far fa-eye"></i> 945 lượt xem</span>
+                        </div>
+                        <p class="news-excerpt">Mùa hè đã đến, hãy cùng PHUBA khám phá top 5 điểm du lịch hấp dẫn nhất tại miền Trung. Từ bãi biển Mỹ Khê tuyệt đẹp đến phố cổ Hội An...</p>
+                        <a href="chitiettintuc.html" class="read-more">Xem thêm <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-item">
+                    <div class="news-image">
+                        <img src="img/news/tin4.jpeg" alt="Tin tức 4">
+                        <div class="news-category">Công ty</div>
+                    </div>
+                    <div class="news-content">
+                        <h3><a href="chitiettintuc.html">PHUBA mở rộng mạng lưới với 5 văn phòng mới tại miền Nam</a></h3>
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar-alt"></i> 01/05/2025</span>
+                            <span class="news-views"><i class="far fa-eye"></i> 678 lượt xem</span>
+                        </div>
+                        <p class="news-excerpt">PHUBA tiếp tục mở rộng mạng lưới với việc khai trương 5 văn phòng mới tại các tỉnh miền Nam. Đây là bước đi chiến lược...</p>
+                        <a href="chitiettintuc.html" class="read-more">Xem thêm <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-item">
+                    <div class="news-image">
+                        <img src="img/news/tin5.png" alt="Tin tức 5">
+                        <div class="news-category">Khuyến mãi</div>
+                    </div>
+                    <div class="news-content">
+                        <h3><a href="chitiettintuc.html">Ưu đãi đặc biệt nhân dịp kỷ niệm 10 năm thành lập</a></h3>
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar-alt"></i> 25/04/2025</span>
+                            <span class="news-views"><i class="far fa-eye"></i> 1,023 lượt xem</span>
+                        </div>
+                        <p class="news-excerpt">Nhân dịp kỷ niệm 10 năm thành lập, PHUBA triển khai chương trình ưu đãi đặc biệt với nhiều quà tặng hấp dẫn và giảm giá vé...</p>
+                        <a href="chitiettintuc.html" class="read-more">Xem thêm <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-item">
+                    <div class="news-image">
+                        <img src="img/news/tin6.png" alt="Tin tức 6">
+                        <div class="news-category">Dịch vụ</div>
+                    </div>
+                    <div class="news-content">
+                        <h3><a href="chitiettintuc.html">PHUBA ra mắt dịch vụ đưa đón tận nơi tại các thành phố lớn</a></h3>
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar-alt"></i> 20/04/2025</span>
+                            <span class="news-views"><i class="far fa-eye"></i> 789 lượt xem</span>
+                        </div>
+                        <p class="news-excerpt">PHUBA chính thức ra mắt dịch vụ đưa đón tận nơi tại Hà Nội, TP. Hồ Chí Minh và Đà Nẵng. Khách hàng có thể đặt dịch vụ...</p>
+                        <a href="chitiettintuc.html" class="read-more">Xem thêm <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pagination">
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#" class="next">Tiếp <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h1>PHUBA</h1>
+                    <div class="contact-info">
+                        <h3>Thông tin liên hệ</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 180 Cao Lỗ, Quận 8, TP. Hồ Chí Minh</p>
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                        <p><i class="fas fa-envelope"></i> Email: info@phuba.vn</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Liên kết nhanh</h3>
+                    <ul>
+                        <li><a href="index.html">Trang chủ</a></li>
+                        <li><a href="lichtrinh.html">Lịch trình</a></li>
+                        <li><a href="tracuuve.html">Tra cứu vé</a></li>
+                        <li><a href="tintuc.html">Tin tức</a></li>
+                        <li><a href="gioithieu.html">Giới thiệu</a></li>
+                    </ul>
+                </div>
+                <div class="footer-subscribe">
+                    <h3>Đăng ký nhận tin</h3>
+                    <p>Nhận thông tin khuyến mãi mới nhất từ PHUBA</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Email của bạn" required>
+                        <button type="submit" class="btn btn-primary">Đăng ký</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

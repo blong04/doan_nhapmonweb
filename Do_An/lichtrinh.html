@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lịch trình - PHUBA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lichtrinh.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="top-header">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="img/home/logo.png" alt="PHUBA Logo">
+                    </a>
+                </div>
+                <div class="auth-buttons">
+                    <a href="dangnhap.html" class="btn btn-outline">Đăng nhập</a>
+                    <a href="dangky.html" class="btn btn-primary">Đăng ký</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-menu">
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li class="active"><a href="lichtrinh.html">Lịch trình</a></li>
+                    <li><a href="tracuuve.html">Tra cứu vé</a></li>
+                    <li><a href="tintuc.html">Tin tức</a></li>
+                    <li><a href="gioithieu.html">Giới thiệu</a></li>
+                    <li><a href="lab.html">Lab thực hành</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <section class="schedule-search">
+        <div class="container">
+            <div class="form-container">
+                <h2>Tìm kiếm lịch trình</h2>
+                <form action="#" method="get">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="departure">Điểm đi</label>
+                            <select id="departure" name="departure" required>
+                                <option value="">Chọn điểm đi</option>
+                                <option value="hanoi">Hà Nội</option>
+                                <option value="hochiminh">TP. Hồ Chí Minh</option>
+                                <option value="danang">Đà Nẵng</option>
+                                <option value="hue">Huế</option>
+                                <option value="nhatrang">Nha Trang</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="destination">Điểm đến</label>
+                            <select id="destination" name="destination" required>
+                                <option value="">Chọn điểm đến</option>
+                                <option value="hanoi">Hà Nội</option>
+                                <option value="hochiminh">TP. Hồ Chí Minh</option>
+                                <option value="danang">Đà Nẵng</option>
+                                <option value="hue">Huế</option>
+                                <option value="nhatrang">Nha Trang</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="departure-date">Ngày đi</label>
+                            <input type="date" id="departure-date" name="departure-date" required>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary btn-search">Tìm kiếm</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="schedule-results">
+        <div class="container">
+            <h2 class="section-title">Kết quả tìm kiếm</h2>
+            <div class="schedule-list">
+                <div class="schedule-item">
+                    <div class="schedule-time">
+                        <div class="departure-time">
+                            <span class="time">07:00</span>
+                            <span class="date">15/05/2025</span>
+                        </div>
+                        <div class="journey-duration">
+                            <span class="duration">8 giờ</span>
+                            <span class="line"></span>
+                        </div>
+                        <div class="arrival-time">
+                            <span class="time">15:00</span>
+                            <span class="date">15/05/2025</span>
+                        </div>
+                    </div>
+                    <div class="schedule-route">
+                        <div class="departure-location">
+                            <span class="city">Hà Nội</span>
+                            <span class="station">Bến xe Mỹ Đình</span>
+                        </div>
+                        <div class="arrival-location">
+                            <span class="city">Thanh Hóa</span>
+                            <span class="station">Bến xe Thanh Hóa</span>
+                        </div>
+                    </div>
+                    <div class="schedule-info">
+                        <div class="bus-type">
+                            <span class="label">Loại xe:</span>
+                            <span class="value">Giường nằm</span>
+                        </div>
+                        <div class="available-seats">
+                            <span class="label">Số ghế trống:</span>
+                            <span class="value">25/40</span>
+                        </div>
+                        <div class="price">
+                            <span class="label">Giá vé:</span>
+                            <span class="value">250.000đ</span>
+                        </div>
+                    </div>
+                    <div class="schedule-actions">
+                        <a href="#" class="btn btn-primary">Đặt vé</a>
+                        <a href="#" class="btn btn-outline">Chi tiết</a>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">
+                        <div class="departure-time">
+                            <span class="time">09:30</span>
+                            <span class="date">15/05/2025</span>
+                        </div>
+                        <div class="journey-duration">
+                            <span class="duration">8 giờ</span>
+                            <span class="line"></span>
+                        </div>
+                        <div class="arrival-time">
+                            <span class="time">17:30</span>
+                            <span class="date">15/05/2025</span>
+                        </div>
+                    </div>
+                    <div class="schedule-route">
+                        <div class="departure-location">
+                            <span class="city">Hà Nội</span>
+                            <span class="station">Bến xe Mỹ Đình</span>
+                        </div>
+                        <div class="arrival-location">
+                            <span class="city">Thanh Hóa</span>
+                            <span class="station">Bến xe Thanh Hóa</span>
+                        </div>
+                    </div>
+                    <div class="schedule-info">
+                        <div class="bus-type">
+                            <span class="label">Loại xe:</span>
+                            <span class="value">Giường nằm</span>
+                        </div>
+                        <div class="available-seats">
+                            <span class="label">Số ghế trống:</span>
+                            <span class="value">18/40</span>
+                        </div>
+                        <div class="price">
+                            <span class="label">Giá vé:</span>
+                            <span class="value">250.000đ</span>
+                        </div>
+                    </div>
+                    <div class="schedule-actions">
+                        <a href="#" class="btn btn-primary">Đặt vé</a>
+                        <a href="#" class="btn btn-outline">Chi tiết</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h1>PHUBA</h1>
+                    <div class="contact-info">
+                        <h3>Thông tin liên hệ</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 180 Cao Lỗ, Quận 8, TP. Hồ Chí Minh</p>
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                        <p><i class="fas fa-envelope"></i> Email: info@phuba.vn</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Liên kết nhanh</h3>
+                    <ul>
+                        <li><a href="index.html">Trang chủ</a></li>
+                        <li><a href="lichtrinh.html">Lịch trình</a></li>
+                        <li><a href="tracuuve.html">Tra cứu vé</a></li>
+                        <li><a href="tintuc.html">Tin tức</a></li>
+                        <li><a href="gioithieu.html">Giới thiệu</a></li>
+                    </ul>
+                </div>
+                <div class="footer-subscribe">
+                    <h3>Đăng ký nhận tin</h3>
+                    <p>Nhận thông tin khuyến mãi mới nhất từ PHUBA</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Email của bạn" required>
+                        <button type="submit" class="btn btn-primary">Đăng ký</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>                           
